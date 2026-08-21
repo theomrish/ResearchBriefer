@@ -61,9 +61,9 @@ def compute_cost(
         input_tokens = input_tokens,
         output_tokens = output_tokens,
         cached_input_tokens = cached_input_tokens,
-        input_cost_usd = input_cost+input_cached_cost,
-        output_cost_usd = output_cost,
-        total_cost_usd = input_cost+output_cost+input_cached_cost,
+        input_cost_usd = round(input_cost+input_cached_cost, 8),
+        output_cost_usd = round(output_cost, 8),
+        total_cost_usd = round(input_cost+output_cost+input_cached_cost, 8),
         latency_ms = latency_ms
 )
 

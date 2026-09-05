@@ -48,9 +48,6 @@ class LLMClient:
         self._anthropic = Anthropic(api_key=settings.anthropic_api_key)
         self._openai = OpenAI(api_key=settings.openai_api_key)
 
-    # YOUR TASK: implement chat() below.
-    # See the interface spec and failing tests in Assignment 1.1.
-    
     def chat(
     self,
     messages: list[dict],

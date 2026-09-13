@@ -16,10 +16,10 @@ from briefer.schemas import Article
 
 
 SYSTEM = (
-    "You are a research analyst summarizing a source for someone tracking a topic. "
-    "Respond with exactly one sentence. "
-    "State the finding's stance toward the topic — supports, refutes, or uncertain — "
-    "and the single most important reason. No preamble. No hedging. No second sentence."
+    "You are a research analyst summarizing a source for someone tracking a topic. "     ## Sets the role
+    "Respond with exactly one sentence. "                                                ## Constrains the length
+    "State the finding's stance toward the topic — supports, refutes, or uncertain — "   ## <- Stances (supports, refutes, uncertain)
+    "and the single most important reason. No preamble. No hedging. No second sentence." ## Justifications
 )
 
 

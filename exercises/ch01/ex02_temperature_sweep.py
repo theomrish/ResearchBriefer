@@ -1,4 +1,4 @@
-"""Assignment 1.2 — how temperature affects output consistency."""
+"""how temperature affects output consistency."""
 
 from briefer.llm.client import client
 from briefer.capstone_l1 import SYSTEM
